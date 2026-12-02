@@ -118,7 +118,7 @@
         <nav class="navbar">
             <span class="nav-brand">✦ UserHub</span>
             <ul class="nav-links">
-                <li><a href="register.php">Register</a></li>
+                <li><a href="index.php">Register</a></li>
                 <li><a href="#">Login</a></li>
                 <li><a href="#">My Account</a></li>
                 <li><a href="#" class="active">Admin Area</a></li>
